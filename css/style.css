@@ -1,0 +1,16 @@
+
+/* para los div */
+.div {
+    background-color: yellow;
+}
+/* para el contenedor principal */
+.hero {
+    background-color: teal;
+    background-position:center ;
+
+}
+/* Para el main del sitio de contacto */
+.main {
+    background-color: white;
+    background-position: center;
+}
